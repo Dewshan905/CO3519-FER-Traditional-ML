@@ -1,0 +1,63 @@
+{
+  "CK": {
+    "strategy": "stratified_image_level",
+    "subject_overlap_checked": false,
+    "fold_count": 3,
+    "fold_support": [
+      {
+        "train": [
+          "Angry",
+          "Fear",
+          "Happy",
+          "Neutral",
+          "Sad",
+          "Surprise"
+        ],
+        "validation": [
+          "Angry",
+          "Fear",
+          "Happy",
+          "Neutral",
+          "Sad",
+          "Surprise"
+        ]
+      },
+      {
+        "train": [
+          "Angry",
+          "Fear",
+          "Happy",
+          "Neutral",
+          "Sad",
+          "Surprise"
+        ],
+        "validation": [
+          "Angry",
+          "Fear",
+          "Happy",
+          "Neutral",
+          "Sad",
+          "Surprise"
+        ]
+      },
+      {
+        "train": [
+          "Angry",
+          "Fear",
+          "Happy",
+          "Neutral",
+          "Sad",
+          "Surprise"
+        ],
+        "validation": [
+          "Angry",
+          "Fear",
+          "Happy",
+          "Neutral",
+          "Sad",
+          "Surprise"
+        ]
+      }
+    ]
+  }
+}

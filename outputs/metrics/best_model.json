@@ -1,0 +1,16 @@
+{
+  "dataset": "CK",
+  "features": "hog",
+  "estimator": "Gaussian NB",
+  "cv_accuracy": NaN,
+  "test_accuracy": 0.6643356643356644,
+  "macro_precision": 0.5699751048218029,
+  "macro_recall": 0.5438764394646748,
+  "macro_f1": 0.5504772062398258,
+  "weighted_f1": 0.6615976925518341,
+  "training_seconds": 0.01200710004195571,
+  "parameters": {
+    "priors": null,
+    "var_smoothing": 1e-09
+  }
+}

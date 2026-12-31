@@ -1,0 +1,20 @@
+[
+  {
+    "true_label": "Happy",
+    "predicted_label": "Happy",
+    "correct": true,
+    "path": "d:\\DEGREE\\Final Year\\CO3519 - Artificial Intelligence\\Assigment\\CO3519_FER_Project\\datasets\\CK\\test\\happy\\0.jpg"
+  },
+  {
+    "true_label": "Neutral",
+    "predicted_label": "Neutral",
+    "correct": true,
+    "path": "d:\\DEGREE\\Final Year\\CO3519 - Artificial Intelligence\\Assigment\\CO3519_FER_Project\\datasets\\CK\\test\\neutral\\101.jpg"
+  },
+  {
+    "true_label": "Surprise",
+    "predicted_label": "Surprise",
+    "correct": true,
+    "path": "d:\\DEGREE\\Final Year\\CO3519 - Artificial Intelligence\\Assigment\\CO3519_FER_Project\\datasets\\CK\\test\\surprise\\0.jpg"
+  }
+]

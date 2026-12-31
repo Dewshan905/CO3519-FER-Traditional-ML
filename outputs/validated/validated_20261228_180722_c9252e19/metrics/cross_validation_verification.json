@@ -1,0 +1,99 @@
+{
+  "JAFFE": {
+    "strategy": "stratified_group_kfold",
+    "subject_overlap_checked": true,
+    "fold_count": 3,
+    "folds": [
+      {
+        "train_subjects": [
+          "KL",
+          "KM",
+          "KR",
+          "MK",
+          "NM"
+        ],
+        "validation_subjects": [
+          "KA",
+          "NA"
+        ],
+        "overlap": [],
+        "train_support": [
+          "Angry",
+          "Fear",
+          "Happy",
+          "Neutral",
+          "Sad",
+          "Surprise"
+        ],
+        "validation_support": [
+          "Angry",
+          "Fear",
+          "Happy",
+          "Neutral",
+          "Sad",
+          "Surprise"
+        ]
+      },
+      {
+        "train_subjects": [
+          "KA",
+          "KR",
+          "MK",
+          "NA",
+          "NM"
+        ],
+        "validation_subjects": [
+          "KL",
+          "KM"
+        ],
+        "overlap": [],
+        "train_support": [
+          "Angry",
+          "Fear",
+          "Happy",
+          "Neutral",
+          "Sad",
+          "Surprise"
+        ],
+        "validation_support": [
+          "Angry",
+          "Fear",
+          "Happy",
+          "Neutral",
+          "Sad",
+          "Surprise"
+        ]
+      },
+      {
+        "train_subjects": [
+          "KA",
+          "KL",
+          "KM",
+          "NA"
+        ],
+        "validation_subjects": [
+          "KR",
+          "MK",
+          "NM"
+        ],
+        "overlap": [],
+        "train_support": [
+          "Angry",
+          "Fear",
+          "Happy",
+          "Neutral",
+          "Sad",
+          "Surprise"
+        ],
+        "validation_support": [
+          "Angry",
+          "Fear",
+          "Happy",
+          "Neutral",
+          "Sad",
+          "Surprise"
+        ]
+      }
+    ]
+  }
+}

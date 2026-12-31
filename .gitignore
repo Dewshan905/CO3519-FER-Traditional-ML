@@ -1,0 +1,18 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing cache
+.pytest_cache/
+
+# Jupyter Notebook cache
+.ipynb_checkpoints/
+
+# Compressed archives
+*.zip

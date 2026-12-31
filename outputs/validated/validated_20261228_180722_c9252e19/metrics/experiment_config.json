@@ -1,0 +1,2183 @@
+{
+  "experiment_id": "validated_20261228_180722_c9252e19",
+  "random_seed": 42,
+  "primary_metric": "macro_f1",
+  "test_selection_policy": "Final test set used only after training-only CV model selection",
+  "nested_cv": "Not used: only 7 JAFFE training subjects are available, making stable nested grouped folds infeasible",
+  "feature_configs": [
+    "lbp",
+    "spatial_lbp",
+    "hog",
+    "fusion"
+  ],
+  "software": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "opencv": "4.10.0",
+    "sklearn": "1.9.1",
+    "scikit_image": "0.26.0",
+    "joblib": "1.6.0"
+  },
+  "experiments": [
+    {
+      "dataset": "JAFFE",
+      "feature": "lbp",
+      "estimator": "SVM",
+      "parameters": {
+        "classifier__C": 10.0,
+        "classifier__gamma": 0.01
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "lbp",
+      "estimator": "KNN",
+      "parameters": {
+        "classifier__n_neighbors": 3,
+        "classifier__p": 2,
+        "classifier__weights": "distance"
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "lbp",
+      "estimator": "Decision Tree",
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 8,
+        "min_samples_split": 5
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "lbp",
+      "estimator": "Gaussian NB-original",
+      "parameters": {
+        "var_smoothing": 1e-09
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "lbp",
+      "estimator": "Gaussian NB-scaled",
+      "parameters": {
+        "classifier__var_smoothing": 1e-09
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "spatial_lbp",
+      "estimator": "SVM",
+      "parameters": {
+        "classifier__C": 10.0,
+        "classifier__gamma": 0.01
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "spatial_lbp",
+      "estimator": "KNN",
+      "parameters": {
+        "classifier__n_neighbors": 7,
+        "classifier__p": 2,
+        "classifier__weights": "uniform"
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "spatial_lbp",
+      "estimator": "Decision Tree",
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": null,
+        "min_samples_split": 2
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "spatial_lbp",
+      "estimator": "Gaussian NB-original",
+      "parameters": {
+        "var_smoothing": 1e-09
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "spatial_lbp",
+      "estimator": "Gaussian NB-scaled",
+      "parameters": {
+        "classifier__var_smoothing": 1e-09
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "hog",
+      "estimator": "SVM",
+      "parameters": {
+        "classifier__C": 1.0,
+        "classifier__gamma": "scale"
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "hog",
+      "estimator": "KNN",
+      "parameters": {
+        "classifier__n_neighbors": 3,
+        "classifier__p": 2,
+        "classifier__weights": "distance"
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "hog",
+      "estimator": "Decision Tree",
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 8,
+        "min_samples_split": 2
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "hog",
+      "estimator": "Gaussian NB-original",
+      "parameters": {
+        "var_smoothing": 1e-09
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "hog",
+      "estimator": "Gaussian NB-scaled",
+      "parameters": {
+        "classifier__var_smoothing": 1e-09
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "fusion",
+      "estimator": "SVM",
+      "parameters": {
+        "classifier__C": 1.0,
+        "classifier__gamma": "scale"
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "fusion",
+      "estimator": "KNN",
+      "parameters": {
+        "classifier__n_neighbors": 3,
+        "classifier__p": 2,
+        "classifier__weights": "distance"
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "fusion",
+      "estimator": "Decision Tree",
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 8,
+        "min_samples_split": 2
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "fusion",
+      "estimator": "Gaussian NB-original",
+      "parameters": {
+        "var_smoothing": 1e-09
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    },
+    {
+      "dataset": "JAFFE",
+      "feature": "fusion",
+      "estimator": "Gaussian NB-scaled",
+      "parameters": {
+        "classifier__var_smoothing": 1e-09
+      },
+      "cv": {
+        "strategy": "stratified_group_kfold",
+        "subject_overlap_checked": true,
+        "fold_count": 3,
+        "folds": [
+          {
+            "train_subjects": [
+              "KL",
+              "KM",
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KA",
+              "NA"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KR",
+              "MK",
+              "NA",
+              "NM"
+            ],
+            "validation_subjects": [
+              "KL",
+              "KM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          },
+          {
+            "train_subjects": [
+              "KA",
+              "KL",
+              "KM",
+              "NA"
+            ],
+            "validation_subjects": [
+              "KR",
+              "MK",
+              "NM"
+            ],
+            "overlap": [],
+            "train_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ],
+            "validation_support": [
+              "Angry",
+              "Fear",
+              "Happy",
+              "Neutral",
+              "Sad",
+              "Surprise"
+            ]
+          }
+        ]
+      },
+      "random_seed": 42,
+      "primary_metric": "macro_f1"
+    }
+  ]
+}

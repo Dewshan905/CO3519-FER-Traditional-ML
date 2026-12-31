@@ -1,0 +1,44 @@
+[
+  {
+    "dataset": "CK",
+    "true_label": "Angry",
+    "predicted_label": "Neutral",
+    "correct": false,
+    "path": "d:\\DEGREE\\Final Year\\CO3519 - Artificial Intelligence\\Assigment\\CO3519_FER_Project\\datasets\\CK\\test\\anger\\0.jpg"
+  },
+  {
+    "dataset": "CK",
+    "true_label": "Angry",
+    "predicted_label": "Angry",
+    "correct": true,
+    "path": "d:\\DEGREE\\Final Year\\CO3519 - Artificial Intelligence\\Assigment\\CO3519_FER_Project\\datasets\\CK\\test\\anger\\10.jpg"
+  },
+  {
+    "dataset": "CK",
+    "true_label": "Angry",
+    "predicted_label": "Sad",
+    "correct": false,
+    "path": "d:\\DEGREE\\Final Year\\CO3519 - Artificial Intelligence\\Assigment\\CO3519_FER_Project\\datasets\\CK\\test\\anger\\13.jpg"
+  },
+  {
+    "dataset": "JAFFE",
+    "true_label": "Angry",
+    "predicted_label": "Angry",
+    "correct": true,
+    "path": "d:\\DEGREE\\Final Year\\CO3519 - Artificial Intelligence\\Assigment\\CO3519_FER_Project\\datasets\\JAFFE\\test\\Angry\\TM.AN1.190.tiff"
+  },
+  {
+    "dataset": "JAFFE",
+    "true_label": "Angry",
+    "predicted_label": "Sad",
+    "correct": false,
+    "path": "d:\\DEGREE\\Final Year\\CO3519 - Artificial Intelligence\\Assigment\\CO3519_FER_Project\\datasets\\JAFFE\\test\\Angry\\UY.AN1.146.tiff"
+  },
+  {
+    "dataset": "JAFFE",
+    "true_label": "Fear",
+    "predicted_label": "Fear",
+    "correct": true,
+    "path": "d:\\DEGREE\\Final Year\\CO3519 - Artificial Intelligence\\Assigment\\CO3519_FER_Project\\datasets\\JAFFE\\test\\Fear\\TM.FE1.196.tiff"
+  }
+]
